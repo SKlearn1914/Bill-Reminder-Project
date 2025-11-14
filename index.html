@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Subscription & Bill Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Advanced Subscription & Bill Reminder</h1>
+        <button id="darkModeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add New Subscription/Bill</h2>
+            <form id="bill-form">
+                <input type="text" id="name" placeholder="Subscription/Bill Name" required>
+                <input type="number" id="amount" placeholder="Amount" required>
+                <input type="date" id="dueDate" required>
+                <input type="time" id="dueTime" required>
+                <select id="frequency" required>
+                    <option value="One-time">One-time</option>
+                    <option value="Daily">Daily</option>
+                    <option value="Weekly">Weekly</option>
+                    <option value="Monthly">Monthly</option>
+                    <option value="Yearly">Yearly</option>
+                </select>
+                <button type="submit">Add Bill</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Upcoming Bills</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Due Date & Time</th>
+                        <th>Frequency</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="bill-list">
+                    <!-- Bills appear here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Advanced Bill Reminder App. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
